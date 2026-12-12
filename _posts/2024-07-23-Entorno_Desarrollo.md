@@ -96,6 +96,7 @@ La ventaja de usar un IDE en línea es la disponibilidad en cualquier dispositiv
 - [Programiz](https://www.programiz.com/cpp-programming/online-compiler/) es un compilador en línea para acompañar sus cursos de programación
 - [cpp.sh](https://cpp.sh/) la ventaja de este editor es poder comparar las diferencias entre distintos estándares de C++ y distintos niveles de optimización del compilador, lo único malo es que no permite directivas `#pragma` ni la librería `<bits/stdc++.h>`
 - [pythontutor](https://pythontutor.com/cpp.html#mode=edit) este es un muy buen debuger en línea ya que contiene representaciones gráficas para visualizar nuestros códigos y también permite el uso de la librería `<bits/stdc++.h>`, lo malo es que no tiene entrada de usuario (no permite `std::cin`), junto con otras [cosas incompatibles](https://docs.google.com/document/d/13_Bc-l2FKMgwPx4dZb0sv7eMfYMHhRVgBRShha8kgbU/edit)
+- [OnlineCompiler.io](https://onlinecompiler.io/es/compilador-cpp-online) compilador en línea gratuito de C++ (G++ 15), sin registro y con un cuadro para la entrada estándar.
 
 ## <i class="fa-solid fa-cloud"></i> IDEs en la nube (Cloud)
 
