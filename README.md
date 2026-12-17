@@ -113,7 +113,7 @@ Para una referencia más avanzada sobre el formato de los textos y Markdown en e
 Esta es una excelente alternativa para tener todo el entorno preparado sin afectar tu sistema base. Sigue la [Guía oficial de Dev Containers](https://code.visualstudio.com/docs/devcontainers/tutorial) si tienes dudas.
 
 1. Instala Docker según tu SO:
-   - *Windows:* `scoop install main/ruby` o `winget install -e --id Docker.DockerDesktop`
+   - *Windows:* `winget install -e --id Docker.DockerDesktop`
    - *macOS:* `brew install --cask docker`
    - *Arch Linux:* `sudo pacman -Sy docker` y `sudo systemctl enable --now docker`
 2. Instala la extensión de [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) en VS Code.
